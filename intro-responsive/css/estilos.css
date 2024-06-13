@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+}
+
+
+
+.row{
+    width: 80%;
+    margin: 0em auto;
+}
+.col{
+
+    width: 20%;
+    display: inline-block;
+    padding: 0.7em;
+    margin: 0em 0.3em;
+    
+}
+/*pantalla tableta*/
+@media screen and (min-width: 600px) and (max-width:900px){
+    .col{
+        width: 40%;
+    }
+    
+}
+/*pantallas moviles*/
+@media screen and ( max-width:601px){
+
+    .col{width: 80%;}
+    .imagenes{
+        width: 80%;
+    }
+}
+.imag{
+    max-width: 100%;
+    display: inline-block;
+    width: 100%;
+}
+.imagenes{
+    width: 100%;
+}

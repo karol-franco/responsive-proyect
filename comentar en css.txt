@@ -1,0 +1,4 @@
+comentar en css
+/* */
+comentar en HTML
+<--   <---

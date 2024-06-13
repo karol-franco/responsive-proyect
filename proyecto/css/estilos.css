@@ -1,0 +1,233 @@
+*{    
+    margin: 0; /* margen como espacio externo*/
+    padding: 0; /* margen como espacio externo*/
+}
+
+body{
+    text-align: right;  /*texto centrado*/
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+nav{
+    background: white;  /*color de fondo*/
+    color: rgb(0, 0, 0); /*color de letra*/
+    height: 4em; /*alto*/
+    position: fixed ri;/*que el menu no se mueva de una posicion*/
+    margin-left: 4em;
+}
+nav ul li{
+    display: inline-block; /*alinear horizontalmente*/
+    margin-right: 2em;
+    line-height: 4em;   /*alinear verticalmente*/
+}
+nav ul li a{
+    color: rgb(0, 0, 0); /*color de fuente*/
+    font-size: 1.0em;  /*tamaño de la fuente*/
+    text-decoration: none; /*decoracion de texto= ninguna*/
+}
+nav img{
+
+    
+    display: block;
+    position: absolute;
+    line-height: 4em;
+    margin-top: 0.3em;
+    width: 35px;
+
+
+}
+
+
+
+h1{
+    color: black; 
+    font-weight: lighter;
+    font-size: 1.8em;
+    text-align: left;
+
+    
+}
+h2{ 
+    color: #000000;
+    font-size: 2.7em ;
+    font-weight: lighter;
+    width: 45%;
+    font-weight: bold;
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+}
+.fila{
+    width: 90% auto;
+    padding: 4em 2em;
+    bottom: auto;
+    margin: auto;
+}
+
+
+
+.fila.texto{
+    margin: 1em 1.5em;
+    display: inline-block;
+    vertical-align: top;
+
+    
+    
+}
+.leer{
+    color: orangered;
+    text-decoration: none;
+}
+
+
+
+
+
+section h3{
+    color: rgb(0, 0, 0);
+    border-bottom: 4px rgb(0, 0, 0) ;
+    margin: 1.5em ; 
+    font-size: 1.8em;/*tamaño de la fuente*/
+    font-weight: bold;/*ancho de la fuente negrita*/
+    
+}
+
+.col{
+    vertical-align: top;/*para alinear el contenido desde arriba*/
+    width: 100%;
+    display: inline-block;
+   
+    
+}
+.p1{
+    font-size: 1em;
+    margin: 2em;
+    width: 45%;
+    vertical-align: top;
+    display: inline-block;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align:left ;
+}
+.ui{
+    width: 45%;
+    left: auto;
+}
+    
+.compu{
+
+    padding: 8px;
+    display: inline-block;
+    width: 41%;
+
+}
+
+
+.digital{    
+    padding: 8px;
+    display: inline-block;
+    width: 53%;
+}
+
+
+.fila .imagen{
+    width: 90%;
+    margin: 2em 3em;
+    text-align: center;
+
+}
+span{
+    color: rgb(219, 108, 17);
+}
+.logos{
+    background-color: rgb(241, 113, 7);
+    color: white;
+    margin: auto;
+    height: 6em;
+    text-align: center;
+    
+}
+.logos ul li {
+    line-height: 4em;
+    width:15%;
+    margin-top: 1em;
+    margin-bottom: 1.5em;
+}
+.logos ul li a{
+    color: white;
+}
+.boton{
+
+    position: absolute;
+    width: 2em 2em;
+    background: linear-gradient(90deg,yellow,rgb(219, 75, 18));
+    color: white;
+    font-size: 1em;
+    margin-top: 1em;
+    padding: 0.5em 0.8em;
+    border: none;
+    font-weight: bold;
+}
+.fila .marketing{
+    vertical-align: top;
+    width: 88%;
+    text-align: left;
+    margin: 0em 1em;
+    font-size: 2.4em;
+
+}
+#dos .fila{
+    width: 90%;
+}
+#dos  .col{
+    width: 95%;
+    text-align: left; 
+
+
+    
+
+}
+ .parrafo{
+    font-size: 1em;
+
+    width: 95%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: inline-flex; 
+    
+    
+} 
+.mas{
+    width: 50%;
+    text-align: left;
+    font-size: 2.5em;
+    margin: 0.3em 2.5em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+.color4{
+    color: rgb(214, 70, 18);
+}
+.row{
+    vertical-align: top;
+    margin: 2em 2em;
+}
+.gafas{
+    width: 43%;
+    padding: 0.5em;
+    
+    
+}
+.fotouno{
+    width: 45%;
+    display: inline-block;
+    padding: 0.5em;
+
+}
+
+#colorfondo{
+    background-color: rgb(206, 205, 205);
+}
+
+
+
+
+

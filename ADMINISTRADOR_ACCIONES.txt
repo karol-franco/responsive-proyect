@@ -1,0 +1,57 @@
+ADMINISTRADOR-ACCIONES
+
+-Deshabilitar cajas de cobro
+-Control de requisitos 
+-Ver el listado de peticiones, quejas o reclamos realizado por los clientes
+-Registrar la salida de un trabajador en el turno
+-Registrar la entrada de un trabajador en el turno
+-Liquidación de trabajadores 
+-Editar películas 
+-Eliminar películas de cartelera 
+-Mirar el número de personas en sala  
+-Información detallada sobre cada película  
+-Información de acuerdo con la edad establecida para cada película 
+-Manejo de horario con el personal   
+-Contratación del personal  
+-Reservaciones  
+-Gestión financiera 
+-Pólizas activas para los trabajadores  
+-Participación en promoción y marketing   
+-Realización de contratos
+-Coordinación de horarios en cada película 
+-Supervisión de acuerdo con cada dinero ingresado 
+-Monitor de boletos 
+-Monitor de bebidas
+-Monitor de comidas 
+-Satisface necesidades del cliente 
+-Programación de eventos 
+-Programador de maratones o estrenos 
+-Seguimiento de sonido en la sala
+-Seguimiento de calidad en e video en la sala 
+-Análisis de datos para identificar tendencias de asistencia y    preferencias de los clientes
+-Alianzas estratégicas 
+-Implementación de tecnologías emergentes
+-Programación de factura
+-Rendimiento de taquilla 
+-Programador de descuentos y promociones 
+-Asistencia y seguimiento en ventas
+-Planificación de horarios
+-Gestión de comentarios 
+-Control de costos 
+-Maximización de ingresos 
+-Personalización de experiencias de los clientes 
+-Análisis de datos predictivos 
+-Distribución de asientos en cada sala 
+-Gestión de programas de fidelización de clientes 
+-Proyecciones privadas 
+-Integración con plataformas de venta de entradas en línea
+-Análisis de competencia en el mercado
+-Gestión de la experiencia en cualquier dispositivo móvil
+-Integración con sistemas de gestión de redes sociales 
+-Relacionista publico en redes sociales 
+
+
+-
+
+
+

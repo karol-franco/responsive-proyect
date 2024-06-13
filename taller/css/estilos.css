@@ -1,0 +1,7 @@
+*{
+    margin: 0%; /* margen como espacio externo*/
+    padding: 0%; /* margen como espacio externo*/
+}
+header{
+    background-image: url('../img/imgfondo.avif');
+}

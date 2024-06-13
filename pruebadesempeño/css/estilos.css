@@ -1,0 +1,152 @@
+*{   
+ margin: 0%; /* margen como espacio externo*/
+ padding: 0%; /* margen como espacio externo*/
+}
+nav{
+    background: rgba(255, 192, 203, 0);  /*color de fondo*/
+    color: rgb(14, 12, 13); /*color de letra*/
+    height: 2em; /*alto*/
+    position: absolute;/*que el menu no se mueva de una posicion*/
+    width: 100%;
+    text-align: center;
+}nav ul li{
+    display: inline-block; /*alinear horizontalmente*/
+    margin-right: 2em;
+    line-height: 4em;   /*alinear verticalmente*/
+    
+}
+nav ul li a{
+    color: rgb(0, 0, 0); /*color de fuente*/
+    font-size: 1.3em;  /*tamaño de la fuente*/
+    text-decoration: none; /*decoracion de texto= ninguna*/
+}
+header{
+    background-image: url('../img/fondo.jpg');
+    
+    width: 100%; 
+}
+.foto{
+    border-radius: 50%; /*redondear bordes*/
+    border: 5px rgba(224, 4, 4, 0) solid; /*borde con ancho color y estilo*/
+    width: 15%;
+    margin-top: 3em;
+    margin-left: 35em;
+}
+h1{
+    text-align: center;
+    margin-bottom: 1em;
+}
+h2{
+    font-size: 1em;
+    color: black;
+    width: 40%;
+    margin-left: 25em;
+    text-align: center;
+    margin-bottom: 2em;
+}
+.boton{
+    position: absolute;
+    width: 2em 2em;
+    background-color: rgb(148, 88, 204);
+    color: white;
+    font-size: 1em;
+    margin-top: 1em;
+    margin-left:-17em;
+    padding: 0.5em 0.8em;
+    border: none;
+    font-weight: bold;
+    margin-bottom: 3em;
+    border-radius: 5%;
+}
+.logos{
+    background-color: rgba(241, 112, 7, 0);
+    color: rgb(0, 0, 0);
+    margin: auto;
+    height: 6em;
+    text-align: center;
+    margin-top: 2em;
+    margin-bottom: 2em;
+    width: 100%;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 2em;
+    
+}
+.col i{
+    display: inline-block;
+    vertical-align: top;/*para alinear el contenido desde arriba*/
+    text-align: left;/*alinear texto a la izquierda*/
+    margin-bottom: 1em;
+    display: inline-block;
+    text-align: center;
+
+    
+}
+.logos .col{
+    display: inline block;
+}
+.logos li{
+    width: 20%;
+    display: inline-block;
+}
+i{
+    width: 100%;
+}
+.fila{
+    text-align: center;
+    font: 2em;
+}
+.col{
+    width: 23%;
+    margin: 1em;
+    padding: 1em;
+    display: inline-block;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5%;
+    box-shadow: 10px 10px 20px 5px rgba(36, 29, 30, 0.37);
+    /* sombra de caja, ejeX ejeY difuminado tamaño de color*/
+}
+.fila-ma{
+    text-align: center;
+    font-size: 1.7em;
+    margin-top: 2em;
+}
+.colores{
+    background-color: rgb(200, 204, 204);
+    padding: 2em;
+}
+.gato{
+    font-size: 0.5em;
+    margin-bottom: 3em;
+
+}
+.descubre{
+    background-color: rgb(151, 212, 240);
+    height: 10em;
+    padding: 2em;
+}
+.oki{
+    font-size: 2em;
+    text-align: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 0.3em;
+    margin-bottom: 0.7em;
+}
+.lorem{
+    font-size: 0.5em;
+    margin: 0.5em;
+}
+.cuatro{
+    font-size: 1em;
+    margin: 1em;
+    color: black;
+    
+}
+.cinco{
+    background-color: white;
+    width: 90%;
+    text-align: center;
+    margin: 2em;
+    margin-left: 4em;
+}
